@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amardandge12345-stack.github.io/shree-junneshwar-school/sitemap.xml
